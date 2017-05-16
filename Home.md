@@ -1,1 +1,1 @@
-Welcome to the AnimationMaker wiki!
+Welcome to the AnimationMaker!
